@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+bin/
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/private/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime data files (keep .gitkeep)
+data/*.txt
+data/*.dat
+!data/.gitkeep

@@ -1,0 +1,11 @@
+package common.exception;
+
+public abstract class HospitalException extends RuntimeException {
+    public HospitalException(String message) {
+        super(message);
+    }
+
+    public HospitalException(String message, Throwable cause) {
+        super(message, cause);
+    }
+}
